@@ -18,4 +18,11 @@ The website would be a web app where tourists could look up destinations find th
 
 The data source for this web app would be the Google Maps API to obtain location and navigation capability. This was tourists could map out where they will be going in the city during their whole tour. We could potentially also use Foursquare to obtain popular destination data. This way, all people will gain search capability for great places in their area.
 
-### Project Idea 3
+### Project Idea 3 - Tenant Management
+There are a lot of residents in the US that rent apartments and other types of residencies. With rent, there is a landlord that collects rent monthly from the tenants and communicates with the tenants about any issues or notices regarding the residence. However, much of this communication and payment occurs offline and is done via mail, phone calls, or in person, which is not always an efficient way for correspondence.
+
+Our solution would be to take such correspondence online and allow online communication and payments between residents and their landlord(s). Our web app would be available to tenants and landlords for registration and would connect tenants to landlords based on residence. After this connection is established, the landlords would be able to set alerts and notices to tenants as well as set monthly payment dues. Tenants could also communicate with their landlord as well as pay their monthly dues.
+
+This web app would be very helpful for anyone who rents property in the US and those who manage such properties. It would eliminate paper interactions between tenants and landlords which take more time and are prone to misplacement. Tenants and landlords would have a direct line to communicate with each other and electronic payments can be more accessible and reliable than sending a check to the landlord or paying in cash. There would also be an electronic record of payments and interactions between tenants and landlords.
+
+This app could use the PayPal REST API to facilitate payments in a secure manner. The PayPal API allows the use of credit cards to pay rent and also the set up for a billing plan, which would make it easier for automatic payments for tenants. The PayPal API also provides a good level of fraud protection for electronic payments, securing tenant credit card info.
