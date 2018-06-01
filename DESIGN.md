@@ -1,4 +1,5 @@
 # Class Diagram
+![erd](/vikaba/wd18-project/blob/master/diagrams/erd.png)
 
 # Sequence Diagrams
 
