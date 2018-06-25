@@ -1,0 +1,1 @@
+The technologies needed for this project are angular, spring boot, and my sql
