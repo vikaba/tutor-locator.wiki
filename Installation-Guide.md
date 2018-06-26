@@ -6,4 +6,4 @@ In the terminal, start the web app with the command `ng serve`.
 Navigate to localhost:4200 to view the web app.
 
 ***
-To run the project on the web, please navigate to [heroku](link).
+To run the project on the web, please navigate to [here](link).
