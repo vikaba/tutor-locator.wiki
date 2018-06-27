@@ -12,12 +12,4 @@ To run this project **locally with editing access to both the front end and the 
 Navigate to localhost:4200 to view the web app. </p>
 
 ***
-To run this project **locally without editing access to the backend code**, please download/clone the [front-end angular code]().
-If you do not have node, or the angular cli installed, please install them to run this project.
-
-Navigate to the directory of the downloaded code in your terminal/console, and install the bootstrap module with the command `npm install bootstrap --save`.
-In the terminal, start the web app with the command `ng serve`.
-Navigate to localhost:4200 to view the web app.
-
-***
 To run the project **on the web**, please navigate [here](link).
