@@ -1,4 +1,4 @@
-<p> To run this project **locally with editing access to both the front end and the backend code**, please download/clone the [front-end angular code](). </p>
+To run this project **locally with editing access to both the front end and the backend code**, please download/clone the [front-end angular code]().
 <p>If you do not have mysql, mysql workbench, STS, maven, spring boot, node, nom, and the angular cli installed, please install them to run this project. </p>
 
 <p> Open mysql workbench and add a new MySQL connection. Edit the field of the new connection to match these parameters </p>
