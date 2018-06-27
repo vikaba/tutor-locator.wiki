@@ -22,7 +22,7 @@
 
 **Use Case 6**
 <p> Provide URL to GitHub Wiki with DETAILED Instructions to test a user related to a domain object, e.g., a user bookmarks their favorite book, a user creates a playlist, a buyer buys a product </p>
-<p> Student creates an appointment: </p>
+<p> Student creates an appointment: TO DO </p>
 
 **Use Case 7**
 <p> Provide URL to GitHub Wiki with DETAILED Instructions to test a domain object related to another domain object, e.g., add a song to a playlist, an order that contains several products, a recipe that contains several ingredie </p>
