@@ -17,7 +17,7 @@
 
 **Use Case 5**
 <p> Provide URL to GitHub Wiki with DETAILED Instructions to test a user views all other users related to the user, e.g., a fan sees all their favorite football (soccer) players in their profile page, a social network user sees all other users they are following and sees users that are following them, etc.of the domain object that merges remote data from API with local data in local database </p>
-<p> TO DO </p>
+<p> Tutor and student? TO DO </p>
 <p> Parent to student: When logged in as a parent, you can navigate to the parent dashboard from the profile page and view all of the students you follow. </p>
 
 **Use Case 6**
