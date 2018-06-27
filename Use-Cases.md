@@ -3,7 +3,7 @@
 <p> Student to Tutor: </p>
 <p> Parent to Student: From the home page, click on login and then login with a parent username and password. You will be at a parent profile page. Click on parent dashboard. To add students to follow, enter a student username and click the plus button. To view that student's scheduled appointments, click on the student in student list on the left and the student appointments will show up on the right. You can also unfollow a student by clicking the x, at which point you won't be able to see that student's appointments. </p>
 
-** Use Case 2 **
+**Use Case 2**
 <p>Provide URL to GitHub Wiki with DETAILED Instructions to test a user searches for list of domain objects that match a criteria, e.g., search for movies with a title, search for events around boston, search for restaurants near me, </p>
 
 <p> Use Case 3 - Provide URL to GitHub Wiki with DETAILED Instructions to test a user views details of a particular domain object listed in the search results, e.g., clicking on a particular movie displays more details of the movie, clicking on a particular restaurant displays more details for that restaurant, etc. </p>
