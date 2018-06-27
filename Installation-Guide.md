@@ -12,4 +12,4 @@ To run this project **locally with editing access to both the front end and the 
 Navigate to localhost:4200 to view the web app. </p>
 
 ***
-To run the project **on the web**, please navigate [here](link).
+To run the project **on the web**, please navigate [here](https://limitless-hollows-40393.herokuapp.com/).
